@@ -1,0 +1,14 @@
+HOW TO RUN
+
+1. Open this folder in VS Code
+2. Open terminal
+3. Run:
+   cd backend
+   npm install
+   npm run dev
+4. Open browser:
+   http://localhost:5000/home.html
+
+Main backend file: backend/server.js
+Main frontend landing page: frontend/home.html
+Main dashboard page: frontend/index.html
