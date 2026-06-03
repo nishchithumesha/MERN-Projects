@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔐 Password Security Analyzer
 
 A comprehensive web application for analyzing password strength, generating strong passwords, and tracking security analysis history with real-time feedback.
